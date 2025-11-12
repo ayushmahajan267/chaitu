@@ -1,0 +1,12 @@
+pipeline {
+	any agent
+	stages {
+		stage('Run') {
+			steps {
+				git branch:'main',url:'https://github.com/ayushmahajan267/chaitu.git'
+				sh 'python3 app.py'
+			}
+		}
+	}
+}
+			
