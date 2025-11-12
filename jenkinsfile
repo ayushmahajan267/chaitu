@@ -4,7 +4,7 @@ pipeline {
 		stage('Run') {
 			steps {
 				git branch:'main',url:'https://github.com/ayushmahajan267/chaitu.git'
-				sh 'python3 app.py'
+				sh 'python3 hello-chaitu.py'
 			}
 		}
 	}
